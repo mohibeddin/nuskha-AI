@@ -1,20 +1,171 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
+<br>
+
+<p align="center">
+<a href="https://nuskha.vercel.app/" target="_blank">
+<img src="https://nuskha.vercel.app/icons/512.png" alt="شعار تطبيق النسخة" width="160">
+</a>
+</p>
+
+<h1 align="center">تطبيق النسخة (Nuskha)</h1>
+
+<p align="center">
+بوابتك الرقمية نحو فهم أعمق للقرآن الكريم
+</p>
+
+<p align="center">
+<a href="https://nuskha.vercel.app/" target="_blank"><strong>🚀 جرب التطبيق الآن »</strong></a>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/version-1.18-blue.svg" alt="Version">
+<img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+</p>
+
 </div>
 
-# Run and deploy your AI Studio app
+📖 عن المشروع
+"النسخة" ليس مجرد تطبيق، بل هو مشروع فكري ومنصة معرفية متكاملة، تم تصميمها بعناية لتكون الرفيق الأمثل لكل من يسعى إلى تعميق صلته بالقرآن الكريم. رؤيتنا كانت واضحة: بناء جسر متين بين أصالة النص القرآني وعلومه الراسخة، وبين القوة الهائلة للتقنيات الحديثة. "النسخة" هو ثمرة هذه الرؤية، أداة شاملة وموثوقة بين يدي الباحث وطالب العلم، ونافذة منيرة لقلب كل مسلم يتوق إلى تدبر كلام الله وفهمه فهماً حقيقياً.
 
-This contains everything you need to run your app locally.
+✨ المميزات الرئيسية
+<details>
+<summary><strong>١. المصحف الرقمي عالي الدقة (High-Fidelity Digital Mushaf)</strong></summary>
+<br>
+نواة النظام القائمة على الموثوقية والدقة المطلقة.
 
-View your app in AI Studio: https://ai.studio/apps/drive/135W-OLPLTJua4oAS-w1JZuilfyNEjvt6
+دعم الروايات المتعددة: دعم أصيل وكامل لروايتي حفص عن عاصم وورش عن نافع، مع إمكانية التنقل الفوري بينهما.
 
-## Run Locally
+مصدر معتمد: استخدام صفحات عالية الجودة من طبعة مجمع الملك فهد لطباعة المصحف الشريف لتجربة قراءة مطابقة للمصحف الورقي.
 
-**Prerequisites:**  Node.js
+عرض يحاكي الواقع: واجهة عرض تحاكي تجربة تقليب المصحف الورقي لتجربة استخدام مألوفة.
+
+<br>
+</details>
+
+<details>
+<summary><strong>٢. الخدمات العلمية التفاعلية (Interactive Scholarly Layer)</strong></summary>
+<br>
+طبقة معرفية غنية تربط كل آية بعالم من العلوم.
+
+بنية ثنائية المستوى:
+
+خدمات على مستوى الصفحة: لفهم عام وسياق متكامل (تفسير كامل، فوائد إجمالية).
+
+خدمات على مستوى الآية: لدراسة معمقة ودقيقة (تفسير الآية، معاني كلماتها، أحكام تجويدها).
+
+محتوى علمي موثوق:
+
+التفسير: التفسير الميسر وتفسير السعدي.
+
+علوم القرآن: معاني المفردات، أحكام التجويد بنظام لوني، فوائد وتدبرات مختارة.
+
+الترجمة: ترجمة معاني القرآن للغة الإنجليزية (Sahih International).
+
+<br>
+</details>
+
+<details>
+<summary><strong>٣. المحرك التحليلي بالذكاء الاصطناعي (AI-Powered Analytical Engine)</strong></summary>
+<br>
+القيمة المضافة الأكثر تفرداً لخدمات تحليلية حصرية.
+
+الميزة
+
+الوصف
+
+🧠 تلخيص ذكي
+
+يقدم تقريراً موجزاً عن رسالة الصفحة المحورية ومواضيعها وهداياتها العملية.
+
+🎓 تدارس أكاديمي
+
+يقدم تحليلاً متعدد الأبعاد للصفحة يشمل السياق، التحليل الموضوعي، الأحكام، واللطائف البلاغية.
+
+⚖️ مقارنة الروايات
+
+أداة متخصصة ترصد الفروقات (الأصولية والفرشية) بين روايتي حفص وورش في الصفحة المعروضة.
+
+🔍 بحث دلالي
+
+تقنية بحث ثورية تفهم معنى استعلام المستخدم للبحث عن المفاهيم والمواضيع بدلاً من الكلمات المفتاحية فقط.
+
+<br>
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+</details>
+
+<details>
+<summary><strong>٤. نظام الاستماع الصوتي المتقدم (Advanced Audio Playback System)</strong></summary>
+<br>
+تجربة استماع غامرة ومصممة خصيصاً لتلاوة القرآن الكريم.
+
+مكتبة صوتية شاملة: وصول إلى تسجيلات عالية الجودة لمجموعة واسعة من مشاهير القراء لكلا الروايتين.
+
+وظائف تحكم احترافية: التكرار المحدد أو اللانهائي، التحكم الدقيق في سرعة التلاوة، ومؤقت الإيقاف التلقائي.
+
+<br>
+</details>
+
+<details>
+<summary><strong>٥. بيئة المستخدم الشخصية (Personalization & Data Management)</strong></summary>
+<br>
+أدوات تتيح للمستخدم تخصيص تجربته وبناء مكتبته المعرفية الخاصة.
+
+تدوين الخواطر: تسجيل التأملات وربطها مباشرة بالصفحات.
+
+الأرشيف الشخصي:
+
+العلامات المرجعية: لحفظ مواضع التوقف بأسماء مخصصة.
+
+المفضلة: ميزة قوية لحفظ أي محتوى أو خدمة على حدة (تفسير آية، ملخص صفحة، فائدة تدبرية) للرجوع إليها في أي وقت.
+
+خصوصية تامة: يتم تخزين كافة بيانات المستخدم بشكل مشفر ومحلي على جهازه فقط، مع إمكانية النسخ الاحتياطي والاستعادة.
+
+<br>
+</details>
+
+🛠️ التقنيات المستخدمة
+الفئة
+
+التقنية
+
+الواجهة الأمامية (Frontend)
+
+React.js, Vite.js
+
+التصميم (Styling)
+
+Tailwind CSS
+
+الذكاء الاصطناعي (AI)
+
+Google Generative AI (Gemini)
+
+الخطوط (Fonts)
+
+Google Fonts (Cairo), UthmanicHafs
+
+الأيقونات (Icons)
+
+Font Awesome
+
+النوع
+
+Progressive Web App (PWA)
+
+🚀 انضم إلينا وكن جزءًا من رحلة التطوير
+إن "النسخة" هو أكثر من مجرد تطبيق؛ إنه دعوة مفتوحة لكل مسلم لإعادة اكتشاف جمال وعمق القرآن الكريم بأدوات عصرية.
+
+جرب التطبيق الآن:
+https://nuskha.vercel.app/
+
+شاركنا رأيك:
+مشاركتكم هي حجر الزاوية في نجاح هذا المشروع. نرحب بكافة الآراء والمقترحات والأفكار التي ستساهم في الارتقاء بالتطبيق. لا تتردد في فتح Issue لمناقشة فكرة جديدة أو الإبلاغ عن مشكلة.
+
+مبادرة تقديرية:
+تقديرًا منا للمساهمين الفاعلين، سنقوم بتخصيص 10 مفاتيح API مجانية لتجربة مميزات الذكاء الاصطناعي المدفوعة، سيتم منحها لأفضل الأعضاء تفاعلاً مع المشروع.
